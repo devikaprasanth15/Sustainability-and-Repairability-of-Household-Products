@@ -8,12 +8,12 @@ An exploratory analysis of 178,749 repair records from RepairMonitor, the platfo
 * **Age has little effect:** About 63% of products up to 2 years old are fully repaired, against about 61% for products over 20 years old, and repairability scores have stayed flat over the years.
 * **Repair activity is growing but concentrated:** Recorded repairs rose from 28 in 2015 to 45,165 in 2025, and the Netherlands contributes about half of all repairs.
 
-Repair outcome of the 10 most repaired products
+
 <img width="1240" height="800" alt="image" src="https://github.com/user-attachments/assets/f29f679a-bd5d-4041-a6f6-a61480664c8d" />
 
 
 
-Most common reasons for unsuccessful repairs
+
 <img width="1240" height="800" alt="image" src="https://github.com/user-attachments/assets/6280e950-5269-4bbd-a81b-623bb844fe98" />
 
 
@@ -46,7 +46,7 @@ Most common reasons for unsuccessful repairs
    ```
 3. Make sure `repairs.csv` and `repairs_text.csv` are in the same folder as the notebook (they can be downloaded from the [RepairMonitor dashboard](https://dashboard.repairmonitor.org/?language=en)), then launch Jupyter and open it:
    ```bash
-   jupyter notebook Sustainability_and_Repairability_of_Household_Products.ipynb
+   jupyter notebook "Sustainability and Repairability of Household Products.ipynb"
    ```
    Run the cells from top to bottom. Section 5 uses tables created in Section 4, so Section 4 must be run first.
 
